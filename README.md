@@ -1,5 +1,7 @@
 # From words to worlds
 
+[Смотреть демо 1080p60](demo-video.mp4) · [Прямой файл MP4](https://raw.githubusercontent.com/MaxGladVlog/Demo-video/main/demo-video.mp4)
+
 25-секундный ролик 3840×2160, 60 FPS, 120 BPM. Сцены анимируются в HTML/Canvas, кадры снимает Chrome, видео собирает FFmpeg.
 
 ## Рендер
