@@ -1,0 +1,3 @@
+#!/bin/sh
+# contact sheet: tools/sheet.sh out.jpg cols frame,frame,...
+python3 tools/render.py --frames $3 --scale 1 --workers 2 --still && ffmpeg -v error -y -pattern_type glob -i 'build/stills/*.jpg' -vf "scale=640:-1,tile=$2" -frames:v 1 $1
